@@ -4,4 +4,4 @@ while e:
  for a in r:
   for j in(a-1,a+1,a-c-1,a+c+1):
    if j in range(len(n))and n[j]>'#'and j not in s:r+=[j];s[j]=s[a]+1
- print(s.get(n.find('E'),-1),file=p)
+ print(s.get(n.find('E'),-1), file=p)
